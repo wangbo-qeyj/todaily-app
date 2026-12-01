@@ -1,0 +1,22 @@
+:root { --accent: #E8743B; --text: #1d1d1f; --muted: #6e6e73; --bg: #fffaf6; --card: #ffffff; --line: #f0e3d8; }
+@media (prefers-color-scheme: dark) {
+  :root { --accent: #FF9A5C; --text: #f5f5f7; --muted: #a1a1a6; --bg: #17130f; --card: #221c17; --line: #3a2f26; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "PingFang SC", sans-serif; color: var(--text); background: var(--bg); }
+main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
+.brand { font-weight: 800; font-size: 20px; color: var(--accent); text-decoration: none; }
+nav.langs { display: flex; gap: 4px; }
+nav.langs button { font: inherit; font-size: 14px; border: 1px solid var(--line); background: var(--card); color: var(--muted); border-radius: 999px; padding: 4px 12px; cursor: pointer; }
+nav.langs button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+h1 { font-size: 34px; line-height: 1.15; margin: 0 0 6px; }
+h2 { font-size: 19px; margin: 28px 0 6px; }
+.updated { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+p { margin: 0 0 16px; }
+a { color: var(--accent); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin: 20px 0; }
+.mail { font-weight: 700; font-size: 18px; word-break: break-all; }
+footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+section[lang] { display: none; }
+section[lang].on { display: block; }
